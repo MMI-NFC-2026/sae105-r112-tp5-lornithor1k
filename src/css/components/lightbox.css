@@ -1,3 +1,45 @@
 /**
 * Lightbox
 */
+
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+  padding: 0;
+  border: none;
+  border-radius: 0.5rem;
+  background: transparent;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 0 2rem rgb(0 0 0 / 0.8);
+  cursor: pointer;
+}
+#lightbox[open] {
+  animation: zoom 600ms;
+}
+@keyframes zoom {
+  from {
+    transform: scale(0.1);
+  }
+}
+
+dialog#lightbox::backdrop {
+  background-color: rgb(0 0 0 / 0.8);
+  backdrop-filter: blur(4px);
+  animation: fade-in 3s;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+#lightbox img {
+  display: block;
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: contain;
+}

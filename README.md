@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : Granger
+- prénom : Simon
+- URL Netlify : https://tangerine-raindrop-68793a.netlify.app/
 
 # Travail
 
